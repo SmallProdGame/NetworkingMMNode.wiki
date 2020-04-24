@@ -2,3 +2,9 @@ In this part, we will explain you how this package works and the different messa
 
 This part is split in three chapters:
 
+[A. Architecture](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.A.-Architecture)
+
+[B. Player](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.B.-Player)
+
+[C. Gameserver](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.C.-Gameserver)
+
