@@ -10,8 +10,17 @@ When you run this project, it will create two TCP servers:
 * The second one is for your game server(s), it will connect to it and then whenever a new room is created or a new player is added to a room, the game server will be contacted
 
 # Summary
-[I. Quick start](https://github.com/SmallProdGame/NetworkingMMNode/wiki/Quick-Start)
-[II. Architecture](https://github.com/SmallProdGame/NetworkingMMNode/wiki/Architecture)
+[&nbsp;&nbsp;I. Quick start](https://github.com/SmallProdGame/NetworkingMMNode/wiki/I.-Quick-Start)
+
+[&nbsp;II. Architecture](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.-Architecture)
+
+[III. Customize](https://github.com/SmallProdGame/NetworkingMMNode/wiki/III.-Customize)
+
+[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A. The Player](https://github.com/SmallProdGame/NetworkingMMNode/wiki/III.-A.-The-Player)
+
+[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B. The Match](https://github.com/SmallProdGame/NetworkingMMNode/wiki/III.-B.-The-Match)
+
+[&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A. The Gameserver](https://github.com/SmallProdGame/NetworkingMMNode/wiki/III.-C.-The-Gameserver)
 
 ---
 Enjoy!
