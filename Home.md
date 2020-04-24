@@ -12,7 +12,17 @@ When you run this project, it will create two TCP servers:
 # Summary
 &nbsp;&nbsp;[I. Quick start](https://github.com/SmallProdGame/NetworkingMMNode/wiki/I.-Quick-Start)
 
-&nbsp;[II. Architecture](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.-Architecture)
+&nbsp;[II. Presentation](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.-Presentation)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[A. Architecture](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.A.-Architecture)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[B. Player](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.B.-Player)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[C. Gameserver](https://github.com/SmallProdGame/NetworkingMMNode/wiki/II.C.-Gameserver)
+
 
 [III. Customize](https://github.com/SmallProdGame/NetworkingMMNode/wiki/III.-Customize)
 
