@@ -1,6 +1,6 @@
 Here you will learn how to customize the Match class by overriding it.
 
-First thing first, make sure you have done the quick start. Now that you are all set, we will create our new Match class!
+First thing first, make sure you have done the [quick start](https://github.com/SmallProdGame/NetworkingMMNode/wiki/I.-Quick-Start). Now that you are all set, we will create our new Match class!
 
 *Here we will do everything in Typescript but you can easily change it in JavaScript.*
 
